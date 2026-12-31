@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+lipinski_analysis.png
+lipinski_results.csv
